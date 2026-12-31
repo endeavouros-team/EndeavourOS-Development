@@ -143,3 +143,9 @@ However, we use the Welcome app and different `settings.conf` files to configure
 ## Dependencies:
 
 [Calamares Dependencies](https://github.com/endeavouros-team/calamares#readme)
+
+## Release notes 
+
+Detailed technical changes for each ISO release, for developers and everyone who wants the full picture:
+
+- [Triton (2026.12.28)](release-notes/triton.md)
